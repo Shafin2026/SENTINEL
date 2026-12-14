@@ -1,0 +1,12 @@
+frame.number,frame.time_epoch,ip.src,ip.dst,frame.len,frame.protocols,tcp.stream,tcp.srcport,tcp.dstport,tcp.flags,tcp.flags.syn,tcp.flags.ack,tcp.flags.reset,tcp.flags.fin,tcp.analysis.retransmission,tcp.len,http.request.method,http.response.code
+"1","1797209889.830556000","192.168.64.1","192.168.64.2","78","eth:ethertype:ip:tcp","0","60915","8080","0x00c2","True","False","False","False",,"0",,
+"2","1797209889.831058000","192.168.64.2","192.168.64.1","74","eth:ethertype:ip:tcp","0","8080","60915","0x0052","True","True","False","False",,"0",,
+"3","1797209889.831172000","192.168.64.1","192.168.64.2","66","eth:ethertype:ip:tcp","0","60915","8080","0x0010","False","True","False","False",,"0",,
+"4","1797209889.831284000","192.168.64.1","192.168.64.2","147","eth:ethertype:ip:tcp:http","0","60915","8080","0x0018","False","True","False","False",,"81","GET",
+"5","1797209889.831547000","192.168.64.2","192.168.64.1","66","eth:ethertype:ip:tcp","0","8080","60915","0x0010","False","True","False","False",,"0",,
+"6","1797209889.841024000","192.168.64.2","192.168.64.1","251","eth:ethertype:ip:tcp","0","8080","60915","0x0018","False","True","False","False",,"185",,
+"7","1797209889.841088000","192.168.64.1","192.168.64.2","66","eth:ethertype:ip:tcp","0","60915","8080","0x0010","False","True","False","False",,"0",,
+"8","1797209889.841199000","192.168.64.2","192.168.64.1","143","eth:ethertype:ip:tcp:http:data-text-lines","0","8080","60915","0x0019","False","True","False","True",,"77",,"200"
+"9","1797209889.841231000","192.168.64.1","192.168.64.2","66","eth:ethertype:ip:tcp","0","60915","8080","0x0010","False","True","False","False",,"0",,
+"10","1797209889.841280000","192.168.64.1","192.168.64.2","66","eth:ethertype:ip:tcp","0","60915","8080","0x0011","False","True","False","True",,"0",,
+"11","1797209889.841636000","192.168.64.2","192.168.64.1","66","eth:ethertype:ip:tcp","0","8080","60915","0x0010","False","True","False","False",,"0",,

@@ -1,0 +1,13 @@
+Status: active
+Logging: on (medium)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    192.168.64.1              
+8080/tcp                   ALLOW IN    Anywhere                  
+9090/tcp                   DENY IN     Anywhere                   (log)
+8080/tcp (v6)              ALLOW IN    Anywhere (v6)             
+9090/tcp (v6)              DENY IN     Anywhere (v6)              (log)
+

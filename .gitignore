@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+__MACOSX/
+.env
+.streamlit/secrets.toml
+captures/*.pcap
+captures/*.pcapng
+screenshots/
+*.pem
+*.key

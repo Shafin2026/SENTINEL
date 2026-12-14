@@ -1,0 +1,12 @@
+# Nmap 7.993 scan initiated Sun Dec 13 19:27:53 2026 as: /opt/homebrew/bin/nmap -sT -p 22,80,443,8080,9090 -oN ./logs/02_pre_firewall_scan.txt 192.168.64.2
+Nmap scan report for 192.168.64.2
+Host is up (0.024s latency).
+
+PORT     STATE  SERVICE
+22/tcp   open   ssh
+80/tcp   closed http
+443/tcp  closed https
+8080/tcp open   http-proxy
+9090/tcp open   zeus-admin
+
+# Nmap done at Sun Dec 13 19:27:54 2026 -- 1 IP address (1 host up) scanned in 0.59 seconds

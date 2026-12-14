@@ -1,0 +1,11 @@
+[Unit]
+Description=SENTINEL internal HTTP lab service
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=analyst
+WorkingDirectory=/home/analyst/sentinel-lab/internal
+ExecStart=/usr/bin/python3 -m http.server 9090 --bind 192.168.64.2
+Restart=on-failure
+[Install]
+WantedBy=multi-user.target
