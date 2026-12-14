@@ -1,6 +1,6 @@
 # SENTINEL | Network Defense & Traffic Analysis (https://sentinel-network-defense.streamlit.app/)
 
-A reproducible, offline network-security evidence workbench built around an authorized macOS / Ubuntu virtual lab. The dashboard analyzes actual exported Wireshark/TShark, Nmap and UFW evidence collected on December 13–14, 2026, rather than a synthetic attack feed.
+A reproducible, offline network-security evidence workbench built around an authorized macOS / Ubuntu virtual lab. The dashboard analyzes actual exported Wireshark/TShark, Nmap and UFW evidence collected locally, 2026, rather than a synthetic attack feed.
 
 ## Results
 
